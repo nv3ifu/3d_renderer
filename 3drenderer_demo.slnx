@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="3drenderer_demo/3drenderer_demo.vcxproj" Id="fda57ecb-033d-4648-9e14-f4b8cb4537be" />
+</Solution>
